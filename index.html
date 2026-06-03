@@ -1,19 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
   <title>SiM-Murid</title>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <link rel="icon" href="https://res.cloudinary.com/dp8rda8g4/image/upload/v1772360020/MTs%20Nurul%20Falah/Logo%20SiM-Murid.png">
   <style>
-    body {
+    html, body {
       margin: 0;
       padding: 0;
+      width: 100%;
+      height: 100%;
       overflow: hidden;
       font-family: sans-serif;
-      height: 100vh;
-      width: 100vw;
+      overscroll-behavior-y: none;
     }
+    
     iframe {
       position: fixed;
       top: 0;
@@ -21,6 +23,7 @@
       width: 100%;
       height: 100%;
       border: none;
+      overscroll-behavior-y: contain;
     }
   </style>
 </head>
